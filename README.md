@@ -1,196 +1,113 @@
-# Hi there 👋, I'm Syed Abid Ali
-
-<h3 align="center">🐍 Python Developer | Backend Engineer | FastAPI Enthusiast | AI & Automation Learner</h3>
-
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=25&center=true&vCenter=true&width=700&height=60&lines=Python+Developer;Backend+Engineer;FastAPI+Developer;SQL+%7C+PostgreSQL+Developer;AI+%26+Automation+Enthusiast;Always+Learning+New+Technologies" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c9fd9&height=220&section=header&text=Syed%20Abid%20Ali&fontSize=56&fontColor=ffffff&fontAlignY=35&desc=Python%20Backend%20%7C%20Full-Stack%20Developer&descAlignY=57&animation=fadeIn" alt="Syed Abid Ali - Python Backend and Full-Stack Developer" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/Abidali-syed21">
-    <img src="https://img.shields.io/github/followers/Abidali-syed21?label=Followers&style=social" />
-  </a>
-  <a href="https://github.com/Abidali-syed21">
-    <img src="https://img.shields.io/github/stars/Abidali-syed21?style=social" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&color=2C9FD9&center=true&vCenter=true&width=650&lines=Building+REST+APIs+with+Python;Automating+repetitive+work;Designing+and+optimizing+databases;Shipping+real-world+web+apps" alt="What I do" />
 </p>
 
----
+<p align="center">
+  <a href="https://www.linkedin.com/in/syed-abid-ali-78a84223a/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:abidsyedali7391@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://almunawerdates.com/"><img src="https://img.shields.io/badge/Live_Project-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live project" /></a>
+</p>
 
 ## 🚀 About Me
 
-💻 Python Developer passionate about building scalable backend applications, REST APIs, automation tools, and AI-powered solutions.
+```python
+class SyedAbidAli:
+    role       = "Software Developer"
+    location   = "Hyderabad, India"
+    education  = "B.E. in ECE, Osmania University"
+    focus      = ["Backend", "REST APIs", "Databases", "Automation"]
+    open_to    = ["India", "Saudi Arabia"]
+```
 
-🎯 Currently focusing on:
+## 🛠️ Tech Stack
 
-* FastAPI Development
-* Backend Engineering
-* SQL & PostgreSQL Optimization
-* Docker & AWS
-* AI Automation Systems
-* Enterprise Application Development
-
-📈 Constantly improving my skills in software architecture, system design, cloud technologies, and modern backend development.
-
----
-
-## 🛠️ Technical Skills
-
-### Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=python" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,js,c,html,css,nodejs,fastapi,flask,django&perline=9" alt="Languages and frameworks" />
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,git,github,docker,linux,vscode,pycharm&perline=9" alt="Databases and tools" />
 </p>
 
-### Backend Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=fastapi,flask,django" />
-</p>
-
-### Databases
-
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,postgresql" />
-</p>
-
-### Cloud & DevOps
-
-<p>
-<img src="https://skillicons.dev/icons?i=aws,docker,linux,git,github" />
-</p>
-
-### Data Analysis
-
-* NumPy
-* Pandas
-* Excel
-* Data Cleaning
-* Data Manipulation
-* Reporting
-
----
+<p align="center"><b>Also:</b> SQL Server · Pandas · NumPy · Power BI · Tableau · Excel · n8n</p>
 
 ## 🔥 Featured Projects
 
-### 🤖 AI Resume Screening System
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>🛒 Al Munawer Store</h3>
+<p>Live e-commerce store for a dates and dry-fruits business, with cart, Razorpay payments and admin dashboard.</p>
+<p><code>Node.js</code> <code>JavaScript</code> <code>HTML</code> <code>CSS</code></p>
+<a href="https://almunawerdates.com/">🌐 Website</a> · <a href="https://github.com/Abidali-syed21/Al-munawer-store">💻 Code</a>
+</td>
+<td width="50%" valign="top">
+<h3>🎫 Support Ticket System</h3>
+<p>Ticket creation, assignment and escalation, with authenticated REST APIs and audit logs.</p>
+<p><code>Python</code> <code>Django</code> <code>PostgreSQL</code></p>
+<a href="https://github.com/Abidali-syed21/support-ticket-system">💻 Code</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>⚙️ Data Processing & Reporting</h3>
+<p>ETL scripts that extract, validate and transform data into daily and monthly reports.</p>
+<p><code>Python</code> <code>Pandas</code> <code>MySQL</code></p>
+<a href="https://github.com/Abidali-syed21/automated-data-processing-reporting-system">💻 Code</a>
+</td>
+<td width="50%" valign="top">
+<h3>📰 News Scraper & Summarizer</h3>
+<p>Scrapes 100+ articles a day, summarizes them with AI and emails a daily digest.</p>
+<p><code>Python</code> <code>Scrapy</code> <code>OpenAI API</code></p>
+<a href="https://github.com/Abidali-syed21/news-scraper-summarizer">💻 Code</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>🔔 Price Tracker & Alerts</h3>
+<p>Configurable scraper that monitors prices across e-commerce sites without code changes.</p>
+<p><code>Python</code> <code>BeautifulSoup</code> <code>SQLAlchemy</code></p>
+<a href="https://github.com/Abidali-syed21/price-tracker-alert-system">💻 Code</a>
+</td>
+<td width="50%" valign="top">
+<h3>📊 Customer Analytics</h3>
+<p>Sales and customer activity reporting with stored procedures, views and data reconciliation.</p>
+<p><code>SQL Server</code> <code>Power BI</code> <code>Pandas</code></p>
+</td>
+</tr>
+</table>
 
-* Resume Parsing using NLP
-* Candidate Skill Extraction
-* AI-based Resume Ranking
-* FastAPI Backend
-* PostgreSQL Database
-* Semantic Matching using AI
+## 💼 Experience
 
-### 💼 Automated Job Tracker
+**Software Developer · HIET Software Solution** (Nov 2023 – Feb 2025)
+- Supported Python, Flask and MySQL business applications and resolved production defects.
+- Designed database schemas, optimized SQL and automated data processing and reporting.
 
-* Daily Job Scraping Automation
-* Resume Matching
-* Email Notifications
-* FastAPI APIs
-* SQL Database Integration
+**Software Developer Intern · WorkFlow US Company** (Jul 2023 – Oct 2023)
+- Analyzed requirements, automated workflows with Python and prepared solution proposals.
 
-### 📚 Learning Management System (LMS)
+## 📈 Impact
 
-* Course Enrollment
-* Student Dashboard
-* Instructor Dashboard
-* Authentication & Authorization
-* Certificate Generation
+| ⏱️ Manual effort | ⚡ App performance | 🐞 Resolution time | ✅ Reporting accuracy |
+|:---:|:---:|:---:|:---:|
+| **40% less** | **30% better** | **20% faster** | **25% higher** |
 
-### 🏢 Employee Management System
+## 📚 Certifications
 
-* Employee CRUD Operations
-* Attendance Tracking
-* Department Management
-* Reporting Dashboard
-* REST APIs
+Generative AI (Simplilearn / Google Cloud) · Power BI (Simplilearn) · Cloud Computing Fundamentals (Udemy) · Software Developer Intern Program (Exposys Data Labs) · SG Virtual Experience (TCS) · Python Programming (Internshala)
 
-### 🛒 E-Commerce Backend System
+## 🌱 Currently Learning
 
-* Product Management
-* Order Processing
-* Inventory Tracking
-* Payment Integration
-* Database Optimization
+`System Design` `Microservices` `Docker & Cloud` `Advanced REST APIs` `AI Integration`
 
----
-
-## 📚 Currently Learning
-
-```text
-Advanced FastAPI
-System Design
-Microservices Architecture
-Docker & Kubernetes
-AWS Cloud Services
-AI Engineering
-Enterprise Backend Development
-```
-
----
-
-## 📈 GitHub Statistics
-
-<p align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=Abidali-syed21&show_icons=true&theme=tokyonight" />
-  <img height="170em" src="https://github-readme-streak-stats.herokuapp.com/?user=Abidali-syed21&theme=tokyonight" />
-</p>
-
----
-
-## 📊 Most Used Languages
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abidali-syed21&layout=compact&theme=tokyonight" />
-</p>
-
----
-
-## 🏆 GitHub Trophies
+## 📊 GitHub Activity
 
 <p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=Abidali-syed21&theme=tokyonight&row=1&column=7" />
+  <img src="https://streak-stats.demolab.com/?user=Abidali-syed21&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
-
----
-
-## 🎯 Career Objective
-
-To build high-quality backend systems, automation solutions, and AI-powered applications while continuously learning modern technologies and contributing to impactful software projects.
-
----
-
-## 📫 Connect With Me
-
-<p align="left">
-
-<a href="https://www.linkedin.com/in/syed-abid-ali-78a84223a/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-<a href="mailto:abidsyedali799@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-<a href="https://github.com/Abidali-syed21">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</p>
-
----
-
-## 👀 Profile Views
-
-<p align="left">
-<img src="https://komarev.com/ghpvc/?username=Abidali-syed21&label=Profile%20Views&color=0e75b6&style=flat" />
-</p>
-
----
 
 <p align="center">
-
-### ⭐ “Code • Learn • Build • Improve • Repeat”
-
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c9fd9,50:203a43,100:0f2027&height=120&section=footer" alt="" />
 </p>
