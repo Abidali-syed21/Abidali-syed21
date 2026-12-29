@@ -20,7 +20,7 @@ class SyedAbidAli:
     location   = "Hyderabad, India"
     education  = "B.E. in ECE, Osmania University"
     focus      = ["Backend", "REST APIs", "Databases", "Automation"]
-    open_to    = ["India", "Saudi Arabia"]
+    open_to    = ["India", "Saudi Arabia", "UAE"]
 ```
 
 ## 🛠️ Tech Stack
