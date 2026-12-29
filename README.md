@@ -26,7 +26,7 @@ class SyedAbidAli:
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,c,html,css,nodejs,fastapi,flask,django&perline=9" alt="Languages and frameworks" />
+  <img src="https://skillicons.dev/icons?i=python,js,c,html,css,react,nodejs,fastapi,flask,django&perline=10" alt="Languages and frameworks" />
   <br/><br/>
   <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,git,github,docker,linux,vscode,pycharm&perline=9" alt="Databases and tools" />
 </p>
